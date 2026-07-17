@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HEHE | Pondasi Awal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Syne:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#690005",
+                        "on-primary-fixed-variant": "#39475f",
+                        "tertiary-fixed-dim": "#38debb",
+                        "tertiary-container": "#001e17",
+                        "on-surface": "#d9e2ff",
+                        "tertiary": "#38debb",
+                        "inverse-primary": "#515f78",
+                        "on-primary-fixed": "#0d1c32",
+                        "on-primary-container": "#74829d",
+                        "surface-container": "#151f37",
+                        "on-secondary": "#20304f",
+                        "on-secondary-fixed-variant": "#374767",
+                        "secondary-fixed-dim": "#b6c6ed",
+                        "inverse-on-surface": "#263049",
+                        "surface": "#08132a",
+                        "surface-dim": "#08132a",
+                        "tertiary-fixed": "#5ffbd6",
+                        "on-surface-variant": "#c5c6cd",
+                        "outline": "#8f9097",
+                        "on-background": "#d9e2ff",
+                        "primary-fixed-dim": "#b9c7e4",
+                        "on-secondary-fixed": "#091b39",
+                        "on-tertiary-fixed": "#002019",
+                        "secondary-fixed": "#d8e2ff",
+                        "primary-container": "#0a192f",
+                        "surface-variant": "#2a344d",
+                        "error-container": "#93000a",
+                        "surface-container-highest": "#2a344d",
+                        "surface-container-lowest": "#030d25",
+                        "surface-container-low": "#101b33",
+                        "error": "#ffb4ab",
+                        "on-error-container": "#ffdad6",
+                        "primary-fixed": "#d6e3ff",
+                        "primary": "#b9c7e4",
+                        "on-tertiary-fixed-variant": "#005142",
+                        "on-primary": "#233148",
+                        "surface-tint": "#b9c7e4",
+                        "background": "#08132a",
+                        "on-tertiary-container": "#00937a",
+                        "outline-variant": "#44474d",
+                        "surface-bright": "#2f3952",
+                        "inverse-surface": "#d9e2ff",
+                        "secondary": "#b6c6ed",
+                        "on-secondary-container": "#a5b5db",
+                        "secondary-container": "#374767",
+                        "surface-container-high": "#1f2942",
+                        "on-tertiary": "#00382d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-edge": "40px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "unit": "4px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Syne"],
+                        "body-sm": ["Space Grotesk"],
+                        "body-lg": ["Space Grotesk"],
+                        "display-lg-mobile": ["Syne"],
+                        "headline-md": ["Syne"],
+                        "label-mono": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["72px", {"lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                        "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display-lg-mobile": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "label-mono": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        ::-webkit-scrollbar {
+            width: 4px;
+            height: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #08132a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #38debb;
+            border-radius: 0px;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .brutal-border {
+            border: 2px solid #8f9097;
+        }
+        .brutal-border-accent {
+            border: 2px solid #38debb;
+        }
+        section {
+            scroll-margin-top: 80px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-lg overflow-x-hidden selection:bg-tertiary selection:text-on-tertiary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface border-b-2 border-outline h-20">
+<div class="flex justify-between items-center px-margin-edge h-full max-w-container-max mx-auto">
+<div class="font-display-lg text-headline-md uppercase tracking-tighter text-on-surface">hehe</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-tertiary font-bold border-b-2 border-tertiary font-body-lg transition-colors duration-150" href="#home">Home</a>
+<a class="text-on-surface-variant hover:bg-tertiary hover:text-on-tertiary transition-colors duration-150 px-2 py-1" href="#tentang">About</a>
+<a class="text-on-surface-variant hover:bg-tertiary hover:text-on-tertiary transition-colors duration-150 px-2 py-1" href="#jurnal">Journal</a>
+<a class="text-on-surface-variant hover:bg-tertiary hover:text-on-tertiary transition-colors duration-150 px-2 py-1" href="#kontak">Contact</a>
+</div>
+<button class="brutal-border-accent px-6 py-2 text-tertiary font-label-mono uppercase tracking-widest hover:bg-tertiary hover:text-on-tertiary active:translate-y-0.5 transition-all duration-150">
+                Connect
+            </button>
+</div>
+</nav>
+<main class="mt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[819px] flex flex-col justify-center px-margin-edge py-gutter max-w-container-max mx-auto" id="home">
+
+<div class="relative z-10 border-l-4 border-tertiary pl-8 md:pl-12">
+<h2 class="font-label-mono text-tertiary uppercase tracking-[0.2em] mb-4">Portofolio Digital v1.0</h2>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-6 max-w-4xl">
+                    Halo, saya Hehe. <br/>
+<span class="text-tertiary">Pondasi awal dimulai dari sini.</span>
+</h1>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mb-10 border-2 border-outline-variant p-6 bg-surface-container-low">
+                    Siswa SMA &amp; Pembelajar Web Development yang terobsesi dengan struktur, logika, dan keindahan dalam baris kode. Membangun dunia digital selapis demi selapis.
+                </p>
+<div class="flex flex-wrap gap-4">
+<a class="bg-tertiary text-on-tertiary px-8 py-4 font-label-mono uppercase tracking-widest hover:bg-transparent hover:text-tertiary brutal-border-accent transition-all duration-200" href="#jurnal">
+                        Lihat Proyek
+                    </a>
+<a class="brutal-border px-8 py-4 text-on-surface font-label-mono uppercase tracking-widest hover:bg-surface-variant transition-all duration-200" href="#tentang">
+                        Kenal Lebih Jauh
+                    </a>
+</div>
+</div>
+</section>
+<!-- Tentang Saya: Filosofi Tanah -->
+<section class="bg-surface-container-lowest py-24 px-margin-edge border-y-2 border-outline" id="tentang">
+<div class="max-w-container-max mx-auto grid md:grid-cols-2 gap-16 items-start">
+<div>
+<h2 class="font-display-lg text-headline-md text-on-surface uppercase mb-8 flex items-center gap-4">
+<span class="w-12 h-[2px] bg-tertiary"></span>
+                        Filosofi Tanah
+                    </h2>
+<div class="space-y-6 text-on-surface-variant font-body-lg leading-relaxed">
+<p>
+                            Dalam bahasa lokal, <strong class="text-tertiary">Tanah</strong> berarti landasan utama. Segala sesuatu yang megah di permukaan selalu berawal dari apa yang terkubur di bawah: akar yang kuat dan pondasi yang tak tergoyahkan.
+                        </p>
+<p>
+                            Pendekatan saya dalam web development mengikuti prinsip ini. Saya tidak mengejar tren yang cepat pudar. Saya fokus pada <span class="text-on-surface font-bold">fundamental HTML, CSS yang presisi, dan logika JavaScript yang solid.</span>
+</p>
+<p>
+                            Bagi saya, kode bukan hanya teks, tapi arsitektur. Setiap tag adalah batu bata, dan setiap fungsi adalah struktur penopang.
+                        </p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="brutal-border p-8 bg-surface-container aspect-square flex flex-col justify-end group hover:border-tertiary transition-colors">
+<span class="font-display-lg text-headline-md text-tertiary mb-2">01</span>
+<h3 class="font-label-mono uppercase tracking-widest text-on-surface">Struktur</h3>
+</div>
+<div class="brutal-border p-8 bg-tertiary aspect-square flex flex-col justify-end group">
+<span class="font-display-lg text-headline-md text-on-tertiary mb-2">02</span>
+<h3 class="font-label-mono uppercase tracking-widest text-on-tertiary">Integritas</h3>
+</div>
+<div class="brutal-border p-8 bg-surface-container aspect-square flex flex-col justify-end group hover:border-tertiary transition-colors">
+<span class="font-display-lg text-headline-md text-tertiary mb-2">03</span>
+<h3 class="font-label-mono uppercase tracking-widest text-on-surface">Ketelitian</h3>
+</div>
+<div class="brutal-border p-8 bg-surface-container aspect-square flex flex-col justify-end group hover:border-tertiary transition-colors">
+<span class="font-display-lg text-headline-md text-tertiary mb-2">04</span>
+<h3 class="font-label-mono uppercase tracking-widest text-on-surface">Pertumbuhan</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- Jurnal Belajar: Slider -->
+<section class="py-24 px-margin-edge max-w-container-max mx-auto overflow-hidden" id="jurnal">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div>
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-md text-on-surface uppercase leading-none">Jurnal Belajar</h2>
+<p class="text-on-surface-variant font-label-mono mt-4">EKSPERIMEN &amp; DOKUMENTASI PROSES</p>
+</div>
+<div class="flex gap-4">
+<button class="brutal-border p-4 hover:bg-surface-variant transition-colors" onclick="document.getElementById('slider').scrollBy({left: -400, behavior: 'smooth'})">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="brutal-border p-4 hover:bg-surface-variant transition-colors" onclick="document.getElementById('slider').scrollBy({left: 400, behavior: 'smooth'})">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="flex gap-8 overflow-x-auto snap-x snap-mandatory pb-12 hide-scrollbar" id="slider">
+<!-- Card 1 -->
+<div class="min-w-[320px] md:min-w-[400px] snap-start brutal-border bg-surface-container-low group overflow-hidden">
+<div class="h-64 overflow-hidden border-b-2 border-outline relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A dark-themed minimalist website layout featuring sharp 90-degree corners, neon teal accent borders, and clean monospaced typography. The style is brutalist and technical, using deep navy blues and high-contrast whites to create a professional coder aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkDeDF2aN_1EkpQdgZJdpMhb9Tru9OXgpVF56fxktMlOYmAW6gGO8p9RgAcXf2rShyMwiqZ1dBau6TOQInZP-XbLs5y0kwIb2J1ZyPmHAtVxDMoPNcY_JuwtgsqCM4J3O6ZyzlkmlyP31qYwleU7b4bZ2MXpy6iI0XJi8JFStuCz0JgImPAcSSnKiDtN6YxGVIoyjwX8ybfgIs63X9B_JCKwB4hdK4his_FKzoTfi70atAJWFtF3bYsg"/>
+<div class="absolute inset-0 bg-primary-container opacity-0 group-hover:opacity-40 transition-opacity"></div>
+</div>
+<div class="p-8">
+<h3 class="font-headline-md text-on-surface mb-2">Form Login Pertama</h3>
+<p class="text-on-surface-variant font-body-sm mb-6">Eksperimen pertama dalam memvalidasi input user dan styling komponen form dengan CSS murni.</p>
+<div class="flex justify-between items-center">
+<span class="font-label-mono text-tertiary">HTML / CSS</span>
+<span class="material-symbols-outlined text-tertiary">open_in_new</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="min-w-[320px] md:min-w-[400px] snap-start brutal-border bg-surface-container-low group overflow-hidden">
+<div class="h-64 overflow-hidden border-b-2 border-outline relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A complex CSS Grid layout illustration visualized as a digital blueprint with glowing neon cyan grid lines over a dark textured midnight blue background. The aesthetic is technical and architectural, highlighting precise alignment and structural balance in web design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxniKe7uAae3w06krnikYxuR4P8N96tFOUE2HacvE65GMKOzje33tYlUh3FHR0owVvXfLbm74KsSUU6wqSSUaAsN70GB9mrTQkrZbbgKpoAJXl4gKuoUYhBGZ4BelGnYLfIIIkH7lYZLnhkzdbWW6KXPF6jG9HUjdV9oSd-vo86LZPDrIT77GEl7ZZAtOWohsj_j-w5n2pdj5ib0tkLw0ixa8yF2Dbt4IvJtGlqQEiLy5nY0HcLShwOw"/>
+</div>
+<div class="p-8">
+<h3 class="font-headline-md text-on-surface mb-2">Layout Grid</h3>
+<p class="text-on-surface-variant font-body-sm mb-6">Memahami sistem koordinat dua dimensi untuk membangun layout yang responsif dan kokoh.</p>
+<div class="flex justify-between items-center">
+<span class="font-label-mono text-tertiary">CSS GRID</span>
+<span class="material-symbols-outlined text-tertiary">open_in_new</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="min-w-[320px] md:min-w-[400px] snap-start brutal-border bg-surface-container-low group overflow-hidden">
+<div class="h-64 overflow-hidden border-b-2 border-outline relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Micro-interaction design concept showing a glowing button element with multiple layered borders and a kinetic energy trail effect. The color scheme is neon green on a charcoal black background, representing modern technical minimalism and fluid web animations." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLzKo5ndCmU1yygkjIG5D-8mlSHgKPhqvLZR4VjyvIHY-ilEacD_u-CxzAe1K9tqlSikoOXz1YrVRkjYrc95i-YCsbJxFtnPFOaV66YX6rP760aNa1TkXO4Mk1cu2yPYId0VT3ufzgylHRTYohWfS73XDa_6-2JAqC429r1nxq-GIBd2kKJjoSas_L2pzrgKRnqlCCVsunhk9EgFbvMFiGEg-VoXJf5kcDWnVXekgW2sWDsjVro3SCJA"/>
+</div>
+<div class="p-8">
+<h3 class="font-headline-md text-on-surface mb-2">Hover Effects</h3>
+<p class="text-on-surface-variant font-body-sm mb-6">Implementasi transisi dan transformasi untuk memberikan feedback visual yang memuaskan.</p>
+<div class="flex justify-between items-center">
+<span class="font-label-mono text-tertiary">INTERACTIONS</span>
+<span class="material-symbols-outlined text-tertiary">open_in_new</span>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="min-w-[320px] md:min-w-[400px] snap-start brutal-border bg-surface-container-low group overflow-hidden">
+<div class="h-64 overflow-hidden border-b-2 border-outline relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A smartphone and desktop screen side-by-side displaying the same website content adapted for different sizes. The visual style is monochromatic and sharp-edged, showing a clean navigation menu shifting from a top bar to a hidden side drawer." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj3lFvjUYdxFCt-vr6VsQD_IdR-mrzVS9aEGxhIIMI87nu4iOK3Iy7BUM_WSy-mrStdiZhQO0dsKjBPsl71mwhCjIo82jEBqS1KnUqcvY4iuCtKMq4yokPRQbz3pC5eTpAH-iHarrIKk5tVHxiCUnuqVgDUch5kMP2o-tJmiRaK379PMYfolHOHuQOLu_D59EJBKqFSSfpEzO8ZIlHVgtoFLuwwCXGjluRjiW7-PuD5d2dpd_-qEaaTA"/>
+</div>
+<div class="p-8">
+<h3 class="font-headline-md text-on-surface mb-2">Responsive Menu</h3>
+<p class="text-on-surface-variant font-body-sm mb-6">Belajar menggunakan media queries untuk memastikan navigasi tetap fungsional di semua layar.</p>
+<div class="flex justify-between items-center">
+<span class="font-label-mono text-tertiary">MOBILE FIRST</span>
+<span class="material-symbols-outlined text-tertiary">open_in_new</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 px-margin-edge bg-surface-container-lowest border-t-2 border-outline" id="kontak">
+<div class="max-w-container-max mx-auto text-center">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface uppercase mb-6">Get in Touch</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto mb-12">Tertarik berkolaborasi atau sekadar ingin bertukar pikiran tentang teknologi? Pintu saya selalu terbuka.</p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+<a class="brutal-border p-8 flex flex-col items-center gap-4 hover:bg-tertiary hover:text-on-tertiary transition-all duration-300 group" href="#">
+<span class="material-symbols-outlined text-tertiary group-hover:text-on-tertiary text-4xl">mail</span>
+<span class="font-label-mono uppercase">Email Me</span>
+</a>
+<a class="brutal-border p-8 flex flex-col items-center gap-4 hover:bg-tertiary hover:text-on-tertiary transition-all duration-300 group" href="#">
+<span class="material-symbols-outlined text-tertiary group-hover:text-on-tertiary text-4xl">code</span>
+<span class="font-label-mono uppercase">Github</span>
+</a>
+<a class="brutal-border p-8 flex flex-col items-center gap-4 hover:bg-tertiary hover:text-on-tertiary transition-all duration-300 group" href="#">
+<span class="material-symbols-outlined text-tertiary group-hover:text-on-tertiary text-4xl">share</span>
+<span class="font-label-mono uppercase">Twitter</span>
+</a>
+</div>
+<div class="mt-20 p-12 brutal-border-accent bg-surface relative overflow-hidden group">
+<div class="relative z-10">
+<h3 class="font-headline-md text-on-surface mb-4">Mulai proyek bersama?</h3>
+<button class="bg-tertiary text-on-tertiary px-12 py-4 font-label-mono uppercase tracking-[0.2em] font-bold hover:scale-105 active:scale-95 transition-all">
+                            Kirim Pesan
+                        </button>
+</div>
+<div class="absolute right-0 bottom-0 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-[200px] leading-none select-none">construction</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container-lowest border-t-2 border-outline">
+<div class="flex flex-col md:flex-row justify-between items-center py-gutter px-margin-edge max-w-container-max mx-auto">
+<div class="font-display-lg text-display-lg-mobile text-on-surface mb-8 md:mb-0">HEHE</div>
+<div class="flex flex-col md:items-end gap-6">
+<div class="flex gap-8 font-label-mono text-label-mono uppercase tracking-widest text-on-surface-variant">
+<a class="hover:text-tertiary underline decoration-2 underline-offset-4 transition-all duration-200" href="#">Github</a>
+<a class="hover:text-tertiary underline decoration-2 underline-offset-4 transition-all duration-200" href="#">LinkedIn</a>
+<a class="hover:text-tertiary underline decoration-2 underline-offset-4 transition-all duration-200" href="#">Twitter</a>
+</div>
+<p class="font-label-mono text-label-mono uppercase tracking-widest text-on-surface-variant">
+                    © 2024 HEHE. BUILT ON SOLID GROUND.
+                </p>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll observer for nav links
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('nav div div a');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - 100)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-tertiary', 'font-bold', 'border-b-2', 'border-tertiary');
+                link.classList.add('text-on-surface-variant');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('text-tertiary', 'font-bold', 'border-b-2', 'border-tertiary');
+                    link.classList.remove('text-on-surface-variant');
+                }
+            });
+        });
+    </script>
+</body></html>
